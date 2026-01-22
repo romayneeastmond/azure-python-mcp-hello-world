@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "Hello World MCP Server": {
+            "url": "https://dev-mcp-server-hello-world.azurewebsites.net/mcp",
+            "type": "http"
+        }
+    }
+}
