@@ -103,7 +103,7 @@ Edit **%USERPROFILE%\AppData\Roaming\Claude\claude_desktop_config.json** or the 
 
 The stdio flag tells the FastMCP Server to use the Standard Input/Outout protocol for communicating the transport method between client and server. 
 
-**Claude Desktopmust be exited completely before new settings are applied** . For Windows, this might involve right clicking within the Notification Area and selecting "Quit".
+**Claude Desktop must be exited completely before new settings are applied** . For Windows, this might involve right clicking within the Notification Area and selecting "Quit".
 
 ## Known Issues
 
